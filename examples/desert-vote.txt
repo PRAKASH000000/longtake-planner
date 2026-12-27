@@ -1,0 +1,7 @@
+# Example: vote-serial survival Short, one beat per line
+You wake up in a desert with no water. | stick figure opens eyes on hot sand, sun overhead
+Your phone shows one bar of signal. | close-up of a cracked phone, one signal bar
+A road is two kilometres north. | distant road shimmering in heat haze
+But a dry riverbed is closer, to the east. | cracked riverbed with animal tracks
+Walk to the road, or follow the riverbed? | figure looks left, then right, question mark above head
+Comment ROAD or RIVER. Tomorrow, we walk your choice. | figure sits, waiting, sunset
